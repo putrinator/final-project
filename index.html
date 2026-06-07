@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Алексей Иванов | Веб-разработчик</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка с навигацией (position: sticky) -->
+    <header class="header">
+        <div class="container header__container">
+            <div class="logo">AlexDev</div>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#about" class="nav__link">Обо мне</a></li>
+                    <li><a href="#skills" class="nav__link">Навыки</a></li>
+                    <li><a href="#projects" class="nav__link">Проекты</a></li>
+                    <li><a href="#contact" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Герой-секция -->
+        <section class="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Привет, я <span class="accent">Алексей</span></h1>
+                    <p class="hero__subtitle">Frontend-разработчик из Москвы</p>
+                    <p class="hero__text">
+                        Создаю современные, адаптивные и быстрые сайты. 
+                        Люблю чистый код и продуманный дизайн.
+                    </p>
+                    <a href="#contact" class="btn btn--primary">Связаться</a>
+                </div>
+                <div class="hero__image">
+                    <img src="https://picsum.photos/id/100/400/400" alt="Аватар разработчика">
+                </div>
+            </div>
+        </section>
+
+        <!-- Обо мне (с псевдоэлементами и анимацией) -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">Обо мне</h2>
+                <div class="about__grid">
+                    <div class="about__card">
+                        <p><strong>👋 Привет!</strong> Меня зовут Алексей, и я увлекаюсь веб-разработкой с 2023 года.</p>
+                        <p>Прошел обучение по верстке HTML/CSS, активно изучаю <em>JavaScript</em> и <strong>React</strong>.</p>
+                        <p>Для меня важно создавать <span class="highlight">доступные и красивые интерфейсы</span>, которые радуют пользователей.</p>
+                    </div>
+                    <div class="about__info">
+                        <ul class="about__list">
+                            <li>🎓 Студент 2 курса колледжа</li>
+                            <li>💻 Люблю решать сложные задачи</li>
+                            <li>🚀 Постоянно учусь новому</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Навыки (Grid + Flexbox) -->
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2 class="section-title">Мои навыки</h2>
+                <div class="skills__grid">
+                    <div class="skill-card">HTML5</div>
+                    <div class="skill-card">CSS3</div>
+                    <div class="skill-card">Flexbox</div>
+                    <div class="skill-card">Grid Layout</div>
+                    <div class="skill-card">Адаптив</div>
+                    <div class="skill-card">Git & GitHub</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Проекты (карточки + hover) -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title">Мои проекты</h2>
+                <div class="projects__grid">
+                    <div class="project-card">
+                        <div class="project-card__image">
+                            <img src="https://picsum.photos/id/26/400/250" alt="Сайт-визитка">
+                        </div>
+                        <h3 class="project-card__title">Сайт-визитка</h3>
+                        <p class="project-card__desc">Первый проект на чистом HTML/CSS с адаптивом и анимациями.</p>
+                        <a href="#" class="project-card__link">Подробнее →</a>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-card__image">
+                            <img src="https://picsum.photos/id/91/400/250" alt="Лендинг кофейни">
+                        </div>
+                        <h3 class="project-card__title">Лендинг кофейни</h3>
+                        <p class="project-card__desc">Grid-сетка, форма заказа, плавные переходы.</p>
+                        <a href="#" class="project-card__link">Подробнее →</a>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-card__image">
+                            <img src="https://picsum.photos/id/155/400/250" alt="Портфолио">
+                        </div>
+                        <h3 class="project-card__title">Портфолио</h3>
+                        <p class="project-card__desc">Текущий проект с кастомными анимациями и формой.</p>
+                        <a href="#" class="project-card__link">Подробнее →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форма (обязательно!!) -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Свяжитесь со мной</h2>
+                <form class="contact__form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="name">Ваше имя</label>
+                        <input type="text" id="name" name="name" placeholder="Алексей" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="alex@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Напишите что-нибудь..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full">Отправить</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <p>&copy; 2026 Алексей Иванов. Все права защищены.</p>
+            <div class="footer__links">
+                <a href="#">GitHub</a>
+                <a href="#">Telegram</a>
+                <a href="#">Вконтакте</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
